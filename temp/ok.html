@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<form action="oo" method="post">
+    {% csrf_token %}
+    <input type="text" name="a1">
+    <input type="submit">
+</form>
+</body>
+</html>

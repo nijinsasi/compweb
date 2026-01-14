@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<a href="additem">sfvc</a>
+{% for username, buy_products in user_buy_products.items %}
+    <h3>{{ username }}</h3>
+    <ul>
+    {% for product in buy_products %}
+        <li>{{ product.brand }}</li>  <!-- Assuming there's a field product_name in your buyProduct model -->
+    {% endfor %}
+    </ul>
+{% endfor %}
+
+
+</body>
+</html>

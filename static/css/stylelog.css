@@ -1,0 +1,76 @@
+body {
+  background-image: url('../images/logbackgroundimage.jpg'); /* Add your background image */
+  background-size: cover;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.login-box {
+  width: 300px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(255, 255, 255, 0.5); /* Transparent white background */
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Soft shadow */
+}
+
+.login-box h2 {
+  margin: 0 0 20px;
+  padding: 0;
+  color: #333;
+  text-align: center;
+}
+
+.textbox {
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.textbox input {
+  width: 100%;
+  padding: 10px;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid #333; /* Bottom border color */
+  outline: none;
+  color: #333;
+  font-size: 16px;
+}
+
+.textbox input::placeholder {
+  color: #666; /* Placeholder color */
+}
+
+.btn {
+  width: 100%;
+  background: #333;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #555; /* Hover background color */
+}
+
+/* Sign Up link style */
+.login-box p {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.login-box p a {
+  color: #333;
+  text-decoration: none;
+}
+
+.login-box p a:hover {
+  text-decoration: underline;
+}

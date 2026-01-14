@@ -1,0 +1,177 @@
+<!--<!DOCTYPE html>-->
+<!--{% load static %}-->
+<!--<html lang="en">-->
+<!--<head>-->
+<!--    <meta charset="UTF-8">-->
+<!--    <meta name="viewport" content="width=device-width, initial-scale=1.0">-->
+<!--    <title>Add Laptop Specs</title>-->
+<!--    <link rel="stylesheet" href="{% static 'css/dasbord.css' %}">-->
+<!--</head>-->
+<!--<body>-->
+<!--    <div class="container">-->
+<!--        <h2>Add Laptop Specs</h2>-->
+<!--        <form action="upload" method="POST" enctype="multipart/form-data">-->
+<!--            {% csrf_token %}-->
+<!--            <div class="form-group">-->
+<!--                <label for="brand">Brand:</label>-->
+<!--                <input type="text" id="brand" name="brand" required>-->
+<!--            </div>-->
+<!--            <div class="form-group">-->
+<!--                <label for="model">Model:</label>-->
+<!--                <input type="text" id="model" name="model" required>-->
+<!--            </div>-->
+<!--            <div class="form-group">-->
+<!--                <label for="specs">Specifications:</label>-->
+<!--                <textarea id="specs" name="specs" rows="5" required></textarea>-->
+<!--            </div>-->
+<!--            <div class="form-group">-->
+<!--                <label for="price">Price:</label>-->
+<!--                <input type="number" id="price" name="price" required>-->
+<!--            </div>-->
+<!--            <div class="form-group">-->
+<!--                <label for="image">Image:</label>-->
+<!--                <input type="file" id="image" name="image" accept="image/*">-->
+<!--            </div>-->
+<!--            <div class="form-group">-->
+<!--                <label for="video">Video (URL):</label>-->
+<!--                <input type="file" id="video" name="video">-->
+<!--            </div>-->
+<!--            <div class="form-group">-->
+<!--                <label for="pr_code">pr_code</label>-->
+<!--                <input type="number" id="pr_code" name="pr_code">-->
+<!--            </div>-->
+<!--            <div class="form-group">-->
+<!--                <label for="category">Category:</label>-->
+<!--                <select id="category" name="category" required>-->
+<!--                    <option value="1">Category 1</option>-->
+<!--                    <option value="2">Category 2</option>-->
+<!--                    <option value="3">Category 3</option>-->
+<!--                </select>-->
+<!--            </div>-->
+<!--            <div class="form-group">-->
+<!--                <button type="submit">Add Laptop</button>-->
+<!--            </div>-->
+<!--        </form>-->
+<!--        <a>{{h}}</a>-->
+<!--        <a href="additem">{{i}}</a>-->
+<!--    </div>-->
+<!--</body>-->
+<!--</html>-->
+<!--<!DOCTYPE html>-->
+<!--{% load static %}-->
+<!--<html lang="en">-->
+<!--<head>-->
+<!--    <meta charset="UTF-8">-->
+<!--    <meta name="viewport" content="width=device-width, initial-scale=1.0">-->
+<!--    <title>Add Laptop Specs</title>-->
+<!--    <link rel="stylesheet" href="{% static 'css/dasbord.css' %}">-->
+<!--</head>-->
+<!--<body>-->
+<!--    <div class="container">-->
+<!--        <h2>Add Laptop Specs</h2>-->
+<!--        <form action="upload" method="POST" enctype="multipart/form-data">-->
+<!--            {% csrf_token %}-->
+<!--            <div class="form-group">-->
+<!--                <label for="brand">Brand:</label>-->
+<!--                <input type="text" id="brand" name="brand" required>-->
+<!--            </div>-->
+<!--            <div class="form-group">-->
+<!--                <label for="model">Model:</label>-->
+<!--                <input type="text" id="model" name="model" required>-->
+<!--            </div>-->
+<!--            <div class="form-group">-->
+<!--                <label for="specs">Specifications:</label>-->
+<!--                <textarea id="specs" name="specs" rows="5" required></textarea>-->
+<!--            </div>-->
+<!--            <div class="form-group">-->
+<!--                <label for="price">Price:</label>-->
+<!--                <input type="number" id="price" name="price" required>-->
+<!--            </div>-->
+<!--            <div class="form-group">-->
+<!--                <label for="image">Image:</label>-->
+<!--                <input type="file" id="image" name="image" accept="image/*">-->
+<!--            </div>-->
+<!--            <div class="form-group">-->
+<!--                <label for="video">Video (URL):</label>-->
+<!--                <input type="file" id="video" name="video">-->
+<!--            </div>-->
+<!--            <div class="form-group">-->
+<!--                <label for="pr_code">pr_code</label>-->
+<!--                <input type="number" id="pr_code" name="pr_code">-->
+<!--            </div>-->
+<!--            <div class="form-group">-->
+<!--                <label for="category">Category:</label>-->
+<!--                <select id="category" name="category" required>-->
+<!--                    <option value="1">Category 1</option>-->
+<!--                    <option value="2">Category 2</option>-->
+<!--                    <option value="3">Category 3</option>-->
+<!--                </select>-->
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Laptop Specs</title>
+    <link rel="stylesheet" href="{% static 'css/dasbord.css' %}">
+</head>
+<body>
+    <div class="container">
+        <h2>Add Laptop Specs</h2>
+        <form action="upload" method="POST" enctype="multipart/form-data">
+            {% csrf_token %}
+            <div class="form-group">
+                <label for="brand">Brand:</label>
+                <input type="text" id="brand" name="brand" required>
+            </div>
+            <div class="form-group">
+                <label for="model">Model:</label>
+                <input type="text" id="model" name="model" required>
+            </div>
+            <div class="form-group">
+                <label for="specs">Specifications:</label>
+                <textarea id="specs" name="specs" rows="5" required></textarea>
+            </div>
+            <div class="form-group">
+                <label for="price">Price:</label>
+                <input type="number" id="price" name="price" required>
+            </div>
+            <div class="form-group">
+                <label for="image">Image:</label>
+                <input type="file" id="image" name="image" accept="image/*" required>
+            </div>
+             <div class="form-group">
+                <label for="image">Image:</label>
+                <input type="file" id="image" name="image2" accept="image/*" required>
+            </div>
+             <div class="form-group">
+                <label for="image">Image:</label>
+                <input type="file" id="image" name="image3" accept="image/*" required>
+            </div>
+<!--            <div class="form-group">-->
+<!--                <label for="video">Video (URL):</label>-->
+<!--                <input type="file" id="video" name="video" required>-->
+<!--            </div>-->
+            <div class="form-group">
+                <label for="pr_code">pr_code</label>
+                <input type="number" id="pr_code" name="pr_code" required>
+            </div>
+            <div class="form-group">
+                <label for="category">Category:</label>
+                <select id="category" name="category" required>
+                    <option value="laptop">laptop</option>
+                    <option value="computer">computer</option>
+                    <option value="accessories">accessories</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <button type="submit">Add</button>
+            </div>
+        </form>
+        <a>{{h}}</a>
+        <label>{{i}}</label>
+        <a href="/admin_profile">go to dashbord??</a>
+    </div>
+</body>
+</html>
+
